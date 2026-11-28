@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T21:53:44.988918+00:00",
+  "generatedAt": "2026-11-28T20:50:28.450589+00:00",
   "funds": [
     {
       "key": "1350694",
@@ -14528,6 +14528,78 @@
           "value": 13539183000.0,
           "shares": 88054.0,
           "weight": 2.97
+        }
+      ],
+      "moves": null,
+      "error": null
+    },
+    {
+      "key": "1717977",
+      "name": "AMS Capital Ltda",
+      "cik": "1717977",
+      "period": "2026-09-30",
+      "filed": "2026-11-27",
+      "totalValue": 289276000.0,
+      "holdings": [
+        {
+          "name": "ISHARES TR",
+          "value": 50318000.0,
+          "shares": 65702.0,
+          "weight": 17.39
+        },
+        {
+          "name": "AMAZON COM INC",
+          "value": 38015000.0,
+          "shares": 152578.0,
+          "weight": 13.14
+        },
+        {
+          "name": "TAIWAN SEMICONDUCTOR MFG LTD",
+          "value": 35982000.0,
+          "shares": 78874.0,
+          "weight": 12.44
+        },
+        {
+          "name": "ALPHABET INC",
+          "value": 32618000.0,
+          "shares": 94798.0,
+          "weight": 11.28
+        },
+        {
+          "name": "MICROSOFT CORP",
+          "value": 25021000.0,
+          "shares": 48783.0,
+          "weight": 8.65
+        },
+        {
+          "name": "ASML HOLDING N V",
+          "value": 17450000.0,
+          "shares": 9632.0,
+          "weight": 6.03
+        },
+        {
+          "name": "NU HLDGS LTD",
+          "value": 13527000.0,
+          "shares": 1068474.0,
+          "weight": 4.68
+        },
+        {
+          "name": "S&amp;P GLOBAL INC",
+          "value": 11532000.0,
+          "shares": 29233.0,
+          "weight": 3.99
+        },
+        {
+          "name": "META PLATFORMS INC",
+          "value": 11378000.0,
+          "shares": 15690.0,
+          "weight": 3.93
+        },
+        {
+          "name": "VISA INC",
+          "value": 11250000.0,
+          "shares": 31309.0,
+          "weight": 3.89
         }
       ],
       "moves": null,
@@ -33342,78 +33414,6 @@
           "value": 11332928000.0,
           "shares": 3881140.0,
           "weight": 2.02
-        }
-      ],
-      "moves": null,
-      "error": null
-    },
-    {
-      "key": "1324290",
-      "name": "Altshuler Shaham Ltd",
-      "cik": "1324290",
-      "period": "2026-09-30",
-      "filed": "2026-11-12",
-      "totalValue": 7045440415000.0,
-      "holdings": [
-        {
-          "name": "TAIWAN SEMICONDUCTOR MANUFAC",
-          "value": 935268421000.0,
-          "shares": 2050173.0,
-          "weight": 13.27
-        },
-        {
-          "name": "NVIDIA CORPORATION",
-          "value": 553031305000.0,
-          "shares": 2421540.0,
-          "weight": 7.85
-        },
-        {
-          "name": "TEVA PHARMACEUTICAL INDS LTD",
-          "value": 499580874000.0,
-          "shares": 12430676.0,
-          "weight": 7.09
-        },
-        {
-          "name": "ALPHABET INC",
-          "value": 393726939000.0,
-          "shares": 1144336.0,
-          "weight": 5.59
-        },
-        {
-          "name": "ELBIT SYS LTD",
-          "value": 334280296000.0,
-          "shares": 497764.0,
-          "weight": 4.74
-        },
-        {
-          "name": "ENLIGHT RENEWABLE ENERGY LTD",
-          "value": 253292101000.0,
-          "shares": 3650982.0,
-          "weight": 3.6
-        },
-        {
-          "name": "NOVA LTD",
-          "value": 208256708000.0,
-          "shares": 551236.0,
-          "weight": 2.96
-        },
-        {
-          "name": "CISCO SYS INC",
-          "value": 197233805000.0,
-          "shares": 1832517.0,
-          "weight": 2.8
-        },
-        {
-          "name": "EXXONMOBIL HOLDINGS CORP",
-          "value": 193429351000.0,
-          "shares": 1188506.0,
-          "weight": 2.75
-        },
-        {
-          "name": "QUALCOMM INC",
-          "value": 188181821000.0,
-          "shares": 1022505.0,
-          "weight": 2.67
         }
       ],
       "moves": null,
