@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:41:02.655635+00:00",
+  "generatedAt": "2026-12-03T15:44:20.272715+00:00",
   "funds": [
     {
       "key": "1350694",
@@ -17867,7 +17867,73 @@
       "key": "2113621",
       "name": "ARWA LLC",
       "cik": "2113621",
-      "error": "HTTP Error 504: Gateway Time-out"
+      "period": "2026-09-30",
+      "filed": "2026-10-21",
+      "totalValue": 271895109000.0,
+      "holdings": [
+        {
+          "name": "ISHARES TR",
+          "value": 42219251000.0,
+          "shares": 398576.0,
+          "weight": 15.53
+        },
+        {
+          "name": "FIDELITY COVINGTON TRUST",
+          "value": 23183928000.0,
+          "shares": 394632.0,
+          "weight": 8.53
+        },
+        {
+          "name": "BERKSHIRE HATHAWAY INC DEL",
+          "value": 21078994000.0,
+          "shares": 40491.0,
+          "weight": 7.75
+        },
+        {
+          "name": "SPDR SERIES TRUST",
+          "value": 15743823000.0,
+          "shares": 199284.0,
+          "weight": 5.79
+        },
+        {
+          "name": "FIRST TR EXCHANGE TRADED FD",
+          "value": 12455716000.0,
+          "shares": 302061.0,
+          "weight": 4.58
+        },
+        {
+          "name": "FIRST TR EXCHANGE-TRADED FD",
+          "value": 11396725000.0,
+          "shares": 244161.0,
+          "weight": 4.19
+        },
+        {
+          "name": "RBB FUND TRUST",
+          "value": 10274791000.0,
+          "shares": 187736.0,
+          "weight": 3.78
+        },
+        {
+          "name": "VANGUARD INDEX FDS",
+          "value": 8818449000.0,
+          "shares": 38543.0,
+          "weight": 3.24
+        },
+        {
+          "name": "AMERICAN CENTY ETF TR",
+          "value": 7091141000.0,
+          "shares": 76397.0,
+          "weight": 2.61
+        },
+        {
+          "name": "BLACKROCK ETF TRUST",
+          "value": 6537491000.0,
+          "shares": 180224.0,
+          "weight": 2.4
+        }
+      ],
+      "moves": null,
+      "error": null
     },
     {
       "key": "1230869",
