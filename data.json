@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:44:20.272715+00:00",
+  "generatedAt": "2026-12-04T21:27:21.629267+00:00",
   "funds": [
     {
       "key": "1350694",
@@ -12302,6 +12302,78 @@
           "value": 689042000.0,
           "shares": 1942.0,
           "weight": 0.59
+        }
+      ],
+      "moves": null,
+      "error": null
+    },
+    {
+      "key": "2167672",
+      "name": "ALPHA SOLUTIONS INVESTMENT ADVISORS LLC",
+      "cik": "2167672",
+      "period": "2026-09-30",
+      "filed": "2026-12-03",
+      "totalValue": 124692728000.0,
+      "holdings": [
+        {
+          "name": "TESLA INC",
+          "value": 22195973000.0,
+          "shares": 89327.0,
+          "weight": 17.8
+        },
+        {
+          "name": "APPLE INC",
+          "value": 14259985000.0,
+          "shares": 74066.0,
+          "weight": 11.44
+        },
+        {
+          "name": "NVIDIA CORPORATION",
+          "value": 11343509000.0,
+          "shares": 22906.0,
+          "weight": 9.1
+        },
+        {
+          "name": "MICROSOFT CORP",
+          "value": 11039767000.0,
+          "shares": 29358.0,
+          "weight": 8.85
+        },
+        {
+          "name": "BOEING CO",
+          "value": 6957276000.0,
+          "shares": 26691.0,
+          "weight": 5.58
+        },
+        {
+          "name": "VANGUARD WORLD FD",
+          "value": 5007701000.0,
+          "shares": 21845.0,
+          "weight": 4.02
+        },
+        {
+          "name": "VANGUARD INDEX FDS",
+          "value": 4420869000.0,
+          "shares": 12047.0,
+          "weight": 3.55
+        },
+        {
+          "name": "AMAZON COM INC",
+          "value": 3881307000.0,
+          "shares": 25545.0,
+          "weight": 3.11
+        },
+        {
+          "name": "ALPHABET INC",
+          "value": 3442795000.0,
+          "shares": 24506.0,
+          "weight": 2.76
+        },
+        {
+          "name": "GENERAL ELECTRIC CO",
+          "value": 3164331000.0,
+          "shares": 24793.0,
+          "weight": 2.54
         }
       ],
       "moves": null,
@@ -28958,6 +29030,78 @@
       "error": null
     },
     {
+      "key": "1964809",
+      "name": "AllGen Financial Advisors, Inc.",
+      "cik": "1964809",
+      "period": "2026-09-30",
+      "filed": "2026-12-03",
+      "totalValue": 464392845000.0,
+      "holdings": [
+        {
+          "name": "VANGUARD INDEX FDS",
+          "value": 99505067000.0,
+          "shares": 264898.0,
+          "weight": 21.43
+        },
+        {
+          "name": "ISHARES TR",
+          "value": 76511159000.0,
+          "shares": 1410611.0,
+          "weight": 16.48
+        },
+        {
+          "name": "VANGUARD BD INDEX FDS",
+          "value": 45223237000.0,
+          "shares": 644665.0,
+          "weight": 9.74
+        },
+        {
+          "name": "VANGUARD INTL EQUITY INDEX F",
+          "value": 40963467000.0,
+          "shares": 493714.0,
+          "weight": 8.82
+        },
+        {
+          "name": "VANGUARD MUN BD FDS",
+          "value": 33888236000.0,
+          "shares": 715546.0,
+          "weight": 7.3
+        },
+        {
+          "name": "ISHARES GOLD TR",
+          "value": 28514820000.0,
+          "shares": 365107.0,
+          "weight": 6.14
+        },
+        {
+          "name": "INVESCO EXCH TRADED FD TR II",
+          "value": 24637670000.0,
+          "shares": 80875.0,
+          "weight": 5.31
+        },
+        {
+          "name": "VANGUARD WORLD FD",
+          "value": 23949191000.0,
+          "shares": 148670.0,
+          "weight": 5.16
+        },
+        {
+          "name": "AMERICAN CENTY ETF TR",
+          "value": 20752721000.0,
+          "shares": 201117.0,
+          "weight": 4.47
+        },
+        {
+          "name": "FRANKLIN TEMPLETON ETF TR",
+          "value": 18631447000.0,
+          "shares": 436743.0,
+          "weight": 4.01
+        }
+      ],
+      "moves": null,
+      "error": null
+    },
+    {
       "key": "1844148",
       "name": "Allegheny Financial Group",
       "cik": "1844148",
@@ -33270,150 +33414,6 @@
           "value": 46085976000.0,
           "shares": 702316.0,
           "weight": 3.99
-        }
-      ],
-      "moves": null,
-      "error": null
-    },
-    {
-      "key": "2110313",
-      "name": "Altrafin AG",
-      "cik": "2110313",
-      "period": "2026-09-30",
-      "filed": "2026-11-12",
-      "totalValue": 244533864000.0,
-      "holdings": [
-        {
-          "name": "MICROSOFT CORP",
-          "value": 35285172000.0,
-          "shares": 1500.0,
-          "weight": 14.43
-        },
-        {
-          "name": "ALPHABET INC",
-          "value": 27571553000.0,
-          "shares": 1700.0,
-          "weight": 11.28
-        },
-        {
-          "name": "AMAZON COM INC",
-          "value": 19461510000.0,
-          "shares": 900.0,
-          "weight": 7.96
-        },
-        {
-          "name": "MASTERCARD INCORPORATED",
-          "value": 19166514000.0,
-          "shares": 350.0,
-          "weight": 7.84
-        },
-        {
-          "name": "TAIWAN SEMICONDUCTOR MANUFAC",
-          "value": 14387447000.0,
-          "shares": 600.0,
-          "weight": 5.88
-        },
-        {
-          "name": "JPMORGAN CHASE &amp; CO",
-          "value": 13393985000.0,
-          "shares": 900.0,
-          "weight": 5.48
-        },
-        {
-          "name": "INTERCONTINENTAL EXCHANGE IN",
-          "value": 9956143000.0,
-          "shares": 1500.0,
-          "weight": 4.07
-        },
-        {
-          "name": "NVIDIA CORPORATION",
-          "value": 9195722000.0,
-          "shares": 120.0,
-          "weight": 3.76
-        },
-        {
-          "name": "FORTINET INC",
-          "value": 9184690000.0,
-          "shares": 1100.0,
-          "weight": 3.76
-        },
-        {
-          "name": "CROWDSTRIKE HLDGS INC",
-          "value": 8459822000.0,
-          "shares": 600.0,
-          "weight": 3.46
-        }
-      ],
-      "moves": null,
-      "error": null
-    },
-    {
-      "key": "1940646",
-      "name": "Altrius Capital Management Inc",
-      "cik": "1940646",
-      "period": "2026-09-30",
-      "filed": "2026-11-05",
-      "totalValue": 560963943000.0,
-      "holdings": [
-        {
-          "name": "ROYAL BANK OF CANADA",
-          "value": 13248560000.0,
-          "shares": 67391.0,
-          "weight": 2.36
-        },
-        {
-          "name": "DEUTSCHE POST AG",
-          "value": 12191118000.0,
-          "shares": 379431.0,
-          "weight": 2.17
-        },
-        {
-          "name": "NXP SEMICONDUCTORS F",
-          "value": 12078875000.0,
-          "shares": 50852.0,
-          "weight": 2.15
-        },
-        {
-          "name": "BP PLC SPONS ADR",
-          "value": 11998330000.0,
-          "shares": 272751.0,
-          "weight": 2.14
-        },
-        {
-          "name": "SIEMENS A.G. ADR",
-          "value": 11780393000.0,
-          "shares": 75855.0,
-          "weight": 2.1
-        },
-        {
-          "name": "CAPGEMINI SE",
-          "value": 11574148000.0,
-          "shares": 491889.0,
-          "weight": 2.06
-        },
-        {
-          "name": "TOTALENERGIES SE",
-          "value": 11493423000.0,
-          "shares": 134426.0,
-          "weight": 2.05
-        },
-        {
-          "name": "RECKITT BENCKISER GROU F",
-          "value": 11411504000.0,
-          "shares": 856719.0,
-          "weight": 2.03
-        },
-        {
-          "name": "MUENCHENER RUECKVERSICHERUNGS",
-          "value": 11371525000.0,
-          "shares": 1008114.0,
-          "weight": 2.03
-        },
-        {
-          "name": "AMBEV SA",
-          "value": 11332928000.0,
-          "shares": 3881140.0,
-          "weight": 2.02
         }
       ],
       "moves": null,
