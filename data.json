@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:27:21.629267+00:00",
+  "generatedAt": "2026-12-05T21:16:27.630742+00:00",
   "funds": [
     {
       "key": "1350694",
@@ -2894,6 +2894,78 @@
           "value": 15825000000.0,
           "shares": 1250000.0,
           "weight": 5.37
+        }
+      ],
+      "moves": null,
+      "error": null
+    },
+    {
+      "key": "1831187",
+      "name": "44 WEALTH MANAGEMENT LLC",
+      "cik": "1831187",
+      "period": "2026-09-30",
+      "filed": "2026-12-04",
+      "totalValue": 302964368000.0,
+      "holdings": [
+        {
+          "name": "MICROSOFT CORP",
+          "value": 28503781000.0,
+          "shares": 55574.0,
+          "weight": 9.41
+        },
+        {
+          "name": "APPLE INC",
+          "value": 15513617000.0,
+          "shares": 46585.0,
+          "weight": 5.12
+        },
+        {
+          "name": "NIKE INC",
+          "value": 11833564000.0,
+          "shares": 334281.0,
+          "weight": 3.91
+        },
+        {
+          "name": "AMAZON COM INC",
+          "value": 9617688000.0,
+          "shares": 38602.0,
+          "weight": 3.17
+        },
+        {
+          "name": "JOHNSON &amp; JOHNSON",
+          "value": 7208448000.0,
+          "shares": 27228.0,
+          "weight": 2.38
+        },
+        {
+          "name": "CHEVRON CORPORATION",
+          "value": 5463123000.0,
+          "shares": 26752.0,
+          "weight": 1.8
+        },
+        {
+          "name": "JPMORGAN CHASE &amp; CO",
+          "value": 5108511000.0,
+          "shares": 15442.0,
+          "weight": 1.69
+        },
+        {
+          "name": "CISCO SYS INC",
+          "value": 4693517000.0,
+          "shares": 43608.0,
+          "weight": 1.55
+        },
+        {
+          "name": "HOME DEPOT INC",
+          "value": 4614214000.0,
+          "shares": 16219.0,
+          "weight": 1.52
+        },
+        {
+          "name": "META PLATFORMS INC",
+          "value": 4547679000.0,
+          "shares": 6271.0,
+          "weight": 1.5
         }
       ],
       "moves": null,
@@ -22985,73 +23057,7 @@
       "key": "1697765",
       "name": "Achmea Investment Management B.V.",
       "cik": "1697765",
-      "period": "2026-09-30",
-      "filed": "2026-10-30",
-      "totalValue": 12586291772000.0,
-      "holdings": [
-        {
-          "name": "NVIDIA CORPORATION",
-          "value": 895743173000.0,
-          "shares": 3919056.0,
-          "weight": 7.12
-        },
-        {
-          "name": "APPLE INC",
-          "value": 827045570000.0,
-          "shares": 2481505.0,
-          "weight": 6.57
-        },
-        {
-          "name": "ALPHABET INC",
-          "value": 645919609000.0,
-          "shares": 1884152.0,
-          "weight": 5.13
-        },
-        {
-          "name": "MICROSOFT CORP",
-          "value": 611539367000.0,
-          "shares": 1191373.0,
-          "weight": 4.86
-        },
-        {
-          "name": "AMAZON COM INC",
-          "value": 362092084000.0,
-          "shares": 1452159.0,
-          "weight": 2.88
-        },
-        {
-          "name": "META PLATFORMS INC",
-          "value": 260363005000.0,
-          "shares": 358748.0,
-          "weight": 2.07
-        },
-        {
-          "name": "BROADCOM INC",
-          "value": 254406433000.0,
-          "shares": 723839.0,
-          "weight": 2.02
-        },
-        {
-          "name": "MICRON TECHNOLOGY INC",
-          "value": 216487780000.0,
-          "shares": 203093.0,
-          "weight": 1.72
-        },
-        {
-          "name": "WALMART INC",
-          "value": 168460381000.0,
-          "shares": 1619775.0,
-          "weight": 1.34
-        },
-        {
-          "name": "JPMORGAN CHASE &amp; CO",
-          "value": 153769116000.0,
-          "shares": 464430.0,
-          "weight": 1.22
-        }
-      ],
-      "moves": null,
-      "error": null
+      "error": "HTTP Error 504: Gateway Time-out"
     },
     {
       "key": "2067071",
@@ -29102,6 +29108,78 @@
       "error": null
     },
     {
+      "key": "1633674",
+      "name": "AllSquare Wealth Management LLC",
+      "cik": "1633674",
+      "period": "2026-09-30",
+      "filed": "2026-12-04",
+      "totalValue": 192209088000.0,
+      "holdings": [
+        {
+          "name": "VANGUARD TOTAL STK MKT",
+          "value": 32444778000.0,
+          "shares": 96772.0,
+          "weight": 16.88
+        },
+        {
+          "name": "VANGUARD SHORT TERM CORP BOND FD ETF",
+          "value": 19492689000.0,
+          "shares": 244484.0,
+          "weight": 10.14
+        },
+        {
+          "name": "VANGUARD FTSE DEVELOPED MARKETS ETF",
+          "value": 13221488000.0,
+          "shares": 211645.0,
+          "weight": 6.88
+        },
+        {
+          "name": "RYDEX ETF TRUST S&amp;P SMALLCAP 600 PURE VA",
+          "value": 8186535000.0,
+          "shares": 68839.0,
+          "weight": 4.26
+        },
+        {
+          "name": "VANGUARD FTSE EMERGING MARKETS ETF",
+          "value": 6329144000.0,
+          "shares": 117730.0,
+          "weight": 3.29
+        },
+        {
+          "name": "VANGUARD TOTAL INTERNATIONAL BOND ETF",
+          "value": 6208414000.0,
+          "shares": 128485.0,
+          "weight": 3.23
+        },
+        {
+          "name": "APPLE INC",
+          "value": 4077084000.0,
+          "shares": 14997.0,
+          "weight": 2.12
+        },
+        {
+          "name": "AAM LOW DURATION PREFERRED AND INCOME SECURITIES ETF",
+          "value": 3654507000.0,
+          "shares": 186788.0,
+          "weight": 1.9
+        },
+        {
+          "name": "JPMORGAN ULTRA-SHORT INCOME ETF",
+          "value": 3419884000.0,
+          "shares": 67600.0,
+          "weight": 1.78
+        },
+        {
+          "name": "MICROSOFT",
+          "value": 3363093000.0,
+          "shares": 6954.0,
+          "weight": 1.75
+        }
+      ],
+      "moves": null,
+      "error": null
+    },
+    {
       "key": "1844148",
       "name": "Allegheny Financial Group",
       "cik": "1844148",
@@ -33331,89 +33409,6 @@
           "value": 5839196000.0,
           "shares": 8052.0,
           "weight": 2.06
-        }
-      ],
-      "moves": null,
-      "error": null
-    },
-    {
-      "key": "1881755",
-      "name": "Altos Ventures Management, Inc.",
-      "cik": "1881755",
-      "period": "2026-09-30",
-      "filed": "2026-11-12",
-      "totalValue": 0,
-      "holdings": [],
-      "moves": null,
-      "error": null
-    },
-    {
-      "key": "1740837",
-      "name": "AltraVue Capital, LLC",
-      "cik": "1740837",
-      "period": "2026-09-30",
-      "filed": "2026-11-12",
-      "totalValue": 1155002127000.0,
-      "holdings": [
-        {
-          "name": "STONEX GROUP ORD",
-          "value": 111817486000.0,
-          "shares": 1729850.0,
-          "weight": 9.68
-        },
-        {
-          "name": "TRIUMPH FINANCIAL ORD",
-          "value": 84158591000.0,
-          "shares": 1402877.0,
-          "weight": 7.29
-        },
-        {
-          "name": "EPLUS ORD",
-          "value": 81886868000.0,
-          "shares": 909753.0,
-          "weight": 7.09
-        },
-        {
-          "name": "VSE ORD",
-          "value": 81661060000.0,
-          "shares": 495817.0,
-          "weight": 7.07
-        },
-        {
-          "name": "IES ORD",
-          "value": 61651887000.0,
-          "shares": 192014.0,
-          "weight": 5.34
-        },
-        {
-          "name": "AGILYSYS ORD",
-          "value": 53468457000.0,
-          "shares": 550767.0,
-          "weight": 4.63
-        },
-        {
-          "name": "UNITEDHEALTH GRP ORD",
-          "value": 52022578000.0,
-          "shares": 141720.0,
-          "weight": 4.5
-        },
-        {
-          "name": "WINMARK ORD",
-          "value": 51663612000.0,
-          "shares": 172103.0,
-          "weight": 4.47
-        },
-        {
-          "name": "BAKER HUGHES CL A ORD",
-          "value": 48264786000.0,
-          "shares": 879140.0,
-          "weight": 4.18
-        },
-        {
-          "name": "UL SOLUTIONS CL A ORD",
-          "value": 46085976000.0,
-          "shares": 702316.0,
-          "weight": 3.99
         }
       ],
       "moves": null,
