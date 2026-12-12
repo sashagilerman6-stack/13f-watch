@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:29:37.168388+00:00",
+  "generatedAt": "2026-12-12T06:29:01.887254+00:00",
   "funds": [
     {
       "key": "1350694",
@@ -6203,73 +6203,7 @@
       "key": "1761961",
       "name": "ACIMA PRIVATE WEALTH, LLC",
       "cik": "1761961",
-      "period": "2026-09-30",
-      "filed": "2026-10-05",
-      "totalValue": 344380808000.0,
-      "holdings": [
-        {
-          "name": "ISHARES CORE S&amp;P 500 ETF",
-          "value": 34697600000.0,
-          "shares": 45306.0,
-          "weight": 10.08
-        },
-        {
-          "name": "GS ACTIVEBETA US LARGE CAP EQUITY ETF",
-          "value": 20488350000.0,
-          "shares": 141260.0,
-          "weight": 5.95
-        },
-        {
-          "name": "ISHARES CORE MSCI EMERGING MARKETS ETF",
-          "value": 16593324000.0,
-          "shares": 204452.0,
-          "weight": 4.82
-        },
-        {
-          "name": "APPLIED FINANCE VALUATION LARGE CAP ETF",
-          "value": 15138400000.0,
-          "shares": 311939.0,
-          "weight": 4.4
-        },
-        {
-          "name": "ISHARES CORE S&amp;P MID-CAP ETF",
-          "value": 14284162000.0,
-          "shares": 198529.0,
-          "weight": 4.15
-        },
-        {
-          "name": "JPMORGAN CORE PLUS BOND ETF",
-          "value": 13356453000.0,
-          "shares": 298268.0,
-          "weight": 3.88
-        },
-        {
-          "name": "INVESCO TOTAL RETURN BOND ETF",
-          "value": 13272916000.0,
-          "shares": 297666.0,
-          "weight": 3.85
-        },
-        {
-          "name": "PIMCO ACTIVE BOND EXCHANGE-TRADED FUND",
-          "value": 13205227000.0,
-          "shares": 151802.0,
-          "weight": 3.83
-        },
-        {
-          "name": "APPLE INC COM",
-          "value": 10463821000.0,
-          "shares": 31421.0,
-          "weight": 3.04
-        },
-        {
-          "name": "INVESCO S&amp;P 500 EQUAL WEIGHT ETF",
-          "value": 10236456000.0,
-          "shares": 49209.0,
-          "weight": 2.97
-        }
-      ],
-      "moves": null,
-      "error": null
+      "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "key": "1510940",
