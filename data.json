@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:55:31.956737+00:00",
+  "generatedAt": "2026-12-31T20:29:29.347446+00:00",
   "funds": [
     {
       "key": "1350694",
@@ -4001,73 +4001,7 @@
       "key": "2111530",
       "name": "71 West Capital Partners",
       "cik": "2111530",
-      "period": "2026-09-30",
-      "filed": "2026-11-04",
-      "totalValue": 3056368845000.0,
-      "holdings": [
-        {
-          "name": "ISHARES TR",
-          "value": 887228982000.0,
-          "shares": 5967351.0,
-          "weight": 29.03
-        },
-        {
-          "name": "VANGUARD INDEX FDS",
-          "value": 318242298000.0,
-          "shares": 2266550.0,
-          "weight": 10.41
-        },
-        {
-          "name": "SELECT SECTOR SPDR TR",
-          "value": 180560440000.0,
-          "shares": 938757.0,
-          "weight": 5.91
-        },
-        {
-          "name": "VANGUARD WORLD FD",
-          "value": 135317762000.0,
-          "shares": 1076771.0,
-          "weight": 4.43
-        },
-        {
-          "name": "APPLE INC",
-          "value": 122183040000.0,
-          "shares": 366894.0,
-          "weight": 4.0
-        },
-        {
-          "name": "SPDR SERIES TRUST",
-          "value": 120810410000.0,
-          "shares": 1521437.0,
-          "weight": 3.95
-        },
-        {
-          "name": "NVIDIA CORPORATION",
-          "value": 111856185000.0,
-          "shares": 489781.0,
-          "weight": 3.66
-        },
-        {
-          "name": "ALPHABET INC",
-          "value": 76921032000.0,
-          "shares": 224286.0,
-          "weight": 2.52
-        },
-        {
-          "name": "STATE STR SPDR S&amp;P 500 ETF T",
-          "value": 50043018000.0,
-          "shares": 65619.0,
-          "weight": 1.64
-        },
-        {
-          "name": "TAIWAN SEMICONDUCTOR MANUFAC",
-          "value": 48931852000.0,
-          "shares": 107262.0,
-          "weight": 1.6
-        }
-      ],
-      "moves": null,
-      "error": null
+      "error": "HTTP Error 502: Bad Gateway"
     },
     {
       "key": "1832749",
